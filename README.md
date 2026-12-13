@@ -27,12 +27,12 @@ Native Android application for managing gym routines, exercises, workout logs, a
 ![status](https://img.shields.io/badge/status-completed-brightgreen)
 [Take a look!! 👀](https://github.com/marioo27/MonsterGYM)
 
-### I ain’t ur fan — Instagram Follower Analyzer
+### Between U & Me — Multiplayer Party Game Hub
 
-Full-stack web application that compares Instagram JSON exports to identify mutual followers, fans, and idols. Built with Spring Boot and Angular, with a public frontend and REST API deployed on Netlify and Render.
+Full-stack web app for party games with local and multi-device rooms. Built with Angular and Express/Socket.IO, with a public frontend and real-time API deployed on Netlify and Render.
 
 ![status](https://img.shields.io/badge/status-completed-brightgreen)
-[Live app 🌐](https://i-aint-ur-fan.netlify.app) · [Repository 👀](https://github.com/marioo27/I-aint-ur-fan)
+[Live app 🌐](https://between-u-and-me.netlify.app) · [Repository 👀](https://github.com/marioo27/Between-u-and-me)
 
 ---
 
